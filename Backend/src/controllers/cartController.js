@@ -310,7 +310,6 @@ export const clearCart = async (req, res) => {
     })
 }
 
-
 export const createPaymentOrder = async (req, res) => {
 
     const userId = req.user;
