@@ -13,6 +13,7 @@ import publicRouter from './routes/publicRouter.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import notificationRouter from './routes/notificationRouter.js';
+import addressRouter from './routes/addressRoute.js';
 
 
 const app = express();
@@ -49,6 +50,7 @@ app.use('/api/products', ProductRouter);
 app.use('/api/cart', cartRouter);
 app.use('/api/order', orderRouter);
 app.use('/api/notification', notificationRouter);
+app.use('/api/address', addressRouter);
 
 app.use('/', publicRouter);
 
